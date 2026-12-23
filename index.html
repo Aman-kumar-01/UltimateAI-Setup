@@ -3,261 +3,383 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ultimate-AI — Download for Windows</title>
-  <meta name="description" content="Download Ultimate-AI Setup (v1.0.0) for Windows." />
-  <style>
-    :root {
-      --bg: #0b0f17;
-      --card: #121826;
-      --card-border: rgba(255, 255, 255, 0.08);
-      --text: #f3f6fc;
-      --muted: #94a3b8;
-      --accent: #3b82f6;
-      --accent-hover: #2563eb;
-      --accent-glow: rgba(59, 130, 246, 0.28);
-      --surface: rgba(255, 255, 255, 0.04);
-      --success: #22c55e;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background:
-        radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.14), transparent 55%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
-
-    .card {
-      width: 100%;
-      max-width: 480px;
-      background: var(--card);
-      border: 1px solid var(--card-border);
-      border-radius: 20px;
-      padding: 36px 30px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-    }
-
-    .header {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      margin-bottom: 20px;
-    }
-
-    .logo {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #3b82f6, #6366f1);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-      box-shadow: 0 8px 24px var(--accent-glow);
-    }
-
-    .logo svg {
-      width: 26px;
-      height: 26px;
-      color: #fff;
-    }
-
-    .title-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    h1 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-
-    .badge {
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(59, 130, 246, 0.15);
-      color: #93c5fd;
-      border: 1px solid rgba(59, 130, 246, 0.25);
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-top: 2px;
-    }
-
-    .desc {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 26px;
-    }
-
-    .download-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-      padding: 15px 20px;
-      border-radius: 12px;
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
-      font-size: 1rem;
-      font-weight: 600;
-      transition: background 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
-      box-shadow: 0 10px 28px var(--accent-glow);
-    }
-
-    .download-btn:hover {
-      background: var(--accent-hover);
-      transform: translateY(-1px);
-    }
-
-    .download-btn:active {
-      transform: translateY(0);
-    }
-
-    .download-btn svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .status {
-      min-height: 20px;
-      margin-top: 10px;
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--success);
-    }
-
-    .meta {
-      margin-top: 22px;
-      background: var(--surface);
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 10px;
-      font-size: 0.85rem;
-    }
-
-    .meta-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
-
-    .meta-label {
-      color: var(--muted);
-    }
-
-    .meta-value {
-      color: var(--text);
-      font-weight: 500;
-      text-align: right;
-      word-break: break-all;
-    }
-
-    @media (max-width: 480px) {
-      .card {
-        padding: 28px 20px;
-      }
-    }
-  </style>
+  <title>Ultimate-AI Studio — AI Video Automation</title>
+  <meta
+    name="description"
+    content="Ultimate-AI Studio is a local-first Windows desktop studio for turning long videos into vertical 9:16 shorts and publishing via official YouTube, Instagram, and Facebook APIs."
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <div class="header">
-      <div class="logo" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3v12" />
-          <path d="m7 10 5 5 5-5" />
-          <path d="M5 20h14" />
-        </svg>
-      </div>
-      <div>
-        <div class="title-row">
-          <h1>Ultimate-AI</h1>
-          <span class="badge">v1.0.0</span>
-        </div>
-        <p class="subtitle">Windows Installer (.exe)</p>
-      </div>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </span>
+        Ultimate-AI Studio
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" style="color: #f4f6fb;">Home</a>
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="#download" class="btn btn-primary btn-sm">Download</a>
+      </nav>
     </div>
+  </header>
 
-    <p class="desc">
-      Click the button below to download the official Ultimate-AI setup for Windows.
-    </p>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="pill-badge">
+          <span class="dot"></span>
+          v1.0.0 &middot; Windows 10 / 11 &middot; Updated Dec 23, 2026
+        </div>
+        <h1>
+          AI Video Studio for<br />
+          <span class="text-gradient">Short-Form Publishing</span>
+        </h1>
+        <p class="hero-sub">
+          Turn long recordings into vertical 9:16 Shorts with subtitles, SEO metadata, and scheduled publishing to YouTube, Instagram, and Facebook using official OAuth 2.0 APIs.
+        </p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">Download for Windows</a>
+          <a href="#studio" class="btn btn-ghost">Preview Studio</a>
+        </div>
+        <div class="hero-meta">
+          136.31 MB &middot; Local-First Processing &middot; Official Google &amp; Meta APIs
+        </div>
 
-    <a
-      id="downloadBtn"
-      class="download-btn"
-      href="./Ultimate-AI-Setup-1.0.0.exe"
-      download="Ultimate-AI-Setup-1.0.0.exe"
-    >
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-        <polyline points="7 10 12 15 17 10" />
-        <line x1="12" y1="15" x2="12" y2="3" />
-      </svg>
-      Download Setup (136.3 MB)
-    </a>
+        <!-- Interactive Studio Preview -->
+        <div class="studio-preview" id="studio">
+          <div class="studio-topbar">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="studio-title">Ultimate-AI Studio</div>
+            <div class="studio-status"><span class="dot"></span> Ready</div>
+          </div>
 
-    <div id="status" class="status" role="status" aria-live="polite"></div>
+          <div class="studio-body">
+            <aside class="studio-sidebar" role="tablist" aria-label="Studio workspace preview">
+              <button class="sb-item active" type="button" data-tab="dashboard">Dashboard</button>
+              <button class="sb-item" type="button" data-tab="library">Video Library</button>
+              <button class="sb-item" type="button" data-tab="review">Clip Review</button>
+              <button class="sb-item" type="button" data-tab="upload">Upload Short</button>
+              <button class="sb-item" type="button" data-tab="calendar">Calendar</button>
+            </aside>
 
-    <section class="meta" aria-label="File details">
-      <div class="meta-row">
-        <span class="meta-label">File</span>
-        <span class="meta-value">Ultimate-AI-Setup-1.0.0.exe</span>
+            <div class="studio-main">
+              <!-- Dashboard Tab -->
+              <div class="tab-panel active" id="tab-dashboard">
+                <div class="panel-head">
+                  <h4>Studio Overview</h4>
+                  <span class="panel-chip">Local Engine</span>
+                </div>
+                <div class="kpi-grid">
+                  <div class="kpi-card">
+                    <span class="kpi-label">Videos Scanned</span>
+                    <strong class="kpi-val">24</strong>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">Approved Clips</span>
+                    <strong class="kpi-val accent-green">18</strong>
+                  </div>
+                  <div class="kpi-card">
+                    <span class="kpi-label">Scheduled</span>
+                    <strong class="kpi-val accent-blue">7</strong>
+                  </div>
+                </div>
+                <div class="mini-list">
+                  <div class="mini-row">
+                    <span>YouTube Shorts</span>
+                    <span class="status-pill ok">Connected</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Instagram Reels</span>
+                    <span class="status-pill muted">OAuth 2.0</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Facebook Reels</span>
+                    <span class="status-pill muted">OAuth 2.0</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Video Library Tab -->
+              <div class="tab-panel" id="tab-library">
+                <div class="panel-head">
+                  <h4>Video Library</h4>
+                  <span class="panel-chip">Folder Watcher</span>
+                </div>
+                <div class="mini-list">
+                  <div class="mini-row">
+                    <span>gameplay_session_01.mp4</span>
+                    <span class="status-pill ok">4 clips</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>stream_highlights_hd.mp4</span>
+                    <span class="status-pill ok">6 clips</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>podcast_episode_12.mp4</span>
+                    <span class="status-pill blue">Processing</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Clip Review Tab -->
+              <div class="tab-panel" id="tab-review">
+                <div class="preview-card">
+                  <div class="preview-screen">
+                    <div class="preview-badge">9:16 &middot; 1080&times;1920</div>
+                    <div class="preview-play" aria-hidden="true">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                      </svg>
+                    </div>
+                    <div class="preview-bottom">
+                      <div class="preview-wave" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                      </div>
+                      <div class="preview-caption">EPIC MOMENT</div>
+                      <div class="preview-progress">
+                        <div class="preview-bar"></div>
+                      </div>
+                      <div class="preview-time"><span>0:18</span><span>0:36</span></div>
+                    </div>
+                  </div>
+                  <div class="preview-info">
+                    <div class="pi-row">
+                      <span class="status-pill ok">Approved</span>
+                      <span class="pi-score">AI Score 96</span>
+                    </div>
+                    <div class="pi-title">Multi-cut vertical Short with 3-word captions</div>
+                    <div class="pi-platforms">
+                      <span>YouTube</span>
+                      <span>Instagram</span>
+                      <span>Facebook</span>
+                    </div>
+                    <div class="pi-controls">
+                      <div class="pi-btn active">Schedule</div>
+                      <div class="pi-btn">Public</div>
+                      <div class="pi-btn">Unlisted</div>
+                      <div class="pi-btn">Private</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Upload Short Tab -->
+              <div class="tab-panel" id="tab-upload">
+                <div class="panel-head">
+                  <h4>Direct Short Publisher</h4>
+                  <span class="panel-chip">One-Click</span>
+                </div>
+                <div class="upload-box">
+                  <strong>Drop your edited 9:16 Short (.mp4)</strong>
+                  <span>Set title, SEO tags, visibility, and publish across platforms.</span>
+                </div>
+                <div class="pi-controls" style="margin-top: 14px;">
+                  <div class="pi-btn active">Public</div>
+                  <div class="pi-btn">Unlisted</div>
+                  <div class="pi-btn">Private</div>
+                  <div class="pi-btn">Schedule</div>
+                </div>
+              </div>
+
+              <!-- Calendar Tab -->
+              <div class="tab-panel" id="tab-calendar">
+                <div class="panel-head">
+                  <h4>Publishing Calendar</h4>
+                  <span class="panel-chip">AM / PM Slots</span>
+                </div>
+                <div class="mini-list">
+                  <div class="mini-row">
+                    <span>Today &middot; 12:00 PM &middot; YouTube Shorts</span>
+                    <span class="status-pill ok">Scheduled</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Today &middot; 03:00 PM &middot; Instagram Reels</span>
+                    <span class="status-pill blue">Queued</span>
+                  </div>
+                  <div class="mini-row">
+                    <span>Tomorrow &middot; 06:00 PM &middot; Facebook Reels</span>
+                    <span class="status-pill muted">Draft</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="meta-row">
-        <span class="meta-label">Version</span>
-        <span class="meta-value">1.0.0</span>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for serious creators</h2>
+          <p>Local-first video automation with official platform publishing.</p>
+        </div>
+        <div class="grid-3">
+          <div class="feature-card">
+            <h3>Moment Detection</h3>
+            <p>Finds engaging highlights using audio energy, speech transcripts, and scene cuts.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Vertical 9:16 Export</h3>
+            <p>Renders 1080&times;1920 clips with smart cropping, smooth transitions, and clean audio.</p>
+          </div>
+          <div class="feature-card">
+            <h3>On-Device Subtitles</h3>
+            <p>Generates automatic captions on your PC with optional 3-word styling.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Topic-Aware SEO</h3>
+            <p>Creates relevant titles, descriptions, and hashtags tailored to each clip.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Publishing Calendar</h3>
+            <p>Schedule AM/PM slots and manage Public, Unlisted, or Private visibility.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Official OAuth 2.0</h3>
+            <p>Uses official YouTube Data API v3 and Meta Graph API with local token encryption.</p>
+          </div>
+        </div>
       </div>
-      <div class="meta-row">
-        <span class="meta-label">Size</span>
-        <span class="meta-value">136.3 MB</span>
+    </section>
+
+    <!-- Workflow -->
+    <section class="section section-alt" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <h2>Three steps to publish</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3>Import</h3>
+            <p>Select your local video folder. Original files stay untouched.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3>Review</h3>
+            <p>Preview clips, adjust titles or captions, and approve your favorites.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3>Publish</h3>
+            <p>Upload or schedule directly to your connected social accounts.</p>
+          </div>
+        </div>
       </div>
-      <div class="meta-row">
-        <span class="meta-label">Platform</span>
-        <span class="meta-value">Windows</span>
+    </section>
+
+    <!-- Download -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-card">
+          <div>
+            <h2>Download Ultimate-AI Studio</h2>
+            <p>Download and install on Windows 10 or 11. Everything is ready out of the box.</p>
+            <div class="meta-pills">
+              <span>Version 1.0.0</span>
+              <span>136.31 MB</span>
+              <span>Updated Dec 23, 2026</span>
+              <span>Windows 10 / 11 (64-bit)</span>
+            </div>
+          </div>
+          <div class="download-cta">
+            <a
+              href="./Ultimate-AI-Setup-1.0.0.exe"
+              download="Ultimate-AI-Setup-1.0.0.exe"
+              class="btn btn-primary"
+            >
+              Download Setup (.exe)
+            </a>
+            <div id="downloadStatus" class="download-status" role="status" aria-live="polite"></div>
+          </div>
+        </div>
       </div>
-      <div class="meta-row">
-        <span class="meta-label">Updated</span>
-        <span class="meta-value">Dec 23, 2026</span>
+    </section>
+
+    <!-- API Compliance -->
+    <section class="section section-compact">
+      <div class="container">
+        <div class="compliance-bar">
+          <div>
+            <strong>API Transparency &amp; Privacy:</strong>
+            Ultimate-AI Studio requests only minimum OAuth permissions needed to upload videos and manage visibility on user-authorized accounts. We never sell or share user data.
+          </div>
+          <div class="compliance-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="data-deletion.html">Data Deletion</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <script>
-    const downloadBtn = document.getElementById("downloadBtn");
-    const statusEl = document.getElementById("status");
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </span>
+            Ultimate-AI Studio
+          </a>
+          <p>Local-first Windows studio for editing vertical 9:16 Shorts and publishing via official YouTube, Instagram, and Facebook APIs.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="index.html">Home</a>
+          <a href="#features">Features</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#download">Download v1.0.0</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="data-deletion.html">Data Deletion</a>
+          <a href="mailto:amankumar950898@gmail.com">Support</a>
+        </div>
+        <div class="footer-col">
+          <h4>More Projects</h4>
+          <div class="footer-project">
+            <a class="footer-ext" href="https://resumebuilder.gcsm.online/" target="_blank" rel="noopener noreferrer">Resume Builder <span class="ext-arrow" aria-hidden="true">&#8599;</span></a>
+            <p class="footer-desc">Online resume creator</p>
+          </div>
+          <div class="footer-project">
+            <a class="footer-ext" href="https://kikhost.in/" target="_blank" rel="noopener noreferrer">KikHost <span class="ext-arrow" aria-hidden="true">&#8599;</span></a>
+            <p class="footer-desc">Web hosting &amp; private servers</p>
+          </div>
+          <div class="footer-project">
+            <a class="footer-ext" href="https://store.gcsm.online/" target="_blank" rel="noopener noreferrer">GCSM Store <span class="ext-arrow" aria-hidden="true">&#8599;</span></a>
+            <p class="footer-desc">Books &amp; digital products</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ultimate-AI Studio &middot; Built by Aman Kumar</span>
+        <span>Updated Dec 23, 2026</span>
+      </div>
+    </div>
+  </footer>
 
-    downloadBtn.addEventListener("click", () => {
-      statusEl.textContent = "Starting download...";
-      setTimeout(() => {
-        statusEl.textContent = "";
-      }, 4000);
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
